@@ -33,7 +33,7 @@ flowchart TD
 
 **게임 진행 30초 구간**
 
-```mermaid
+```
 flowchart TD
     A["스위치 확인<br/>10ms마다"] --> B{"Measure 눌림?"}
     B -- 아니오 --> T{"30초 지남?"}
