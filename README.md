@@ -48,8 +48,6 @@ flowchart TD
 
 ### 부품 구성도
 
-<!-- 수정: 핀을 바꾸면 pinmap.md, circuit.drawio와 함께 고친다. 괄호 안 숫자는 40핀 헤더의 물리 핀 번호다. -->
-
 **부품**
 
 | 부품 | 수량 | 역할 | 연결 (물리 핀) |
@@ -90,12 +88,6 @@ flowchart TD
 | 초음파 센서 Vcc | 3.3V와 섞이지 않게 2번 핀(5V)에 직접 연결 |
 | 초음파 센서 Trigger | GPIO 27에 직접 연결 (센서가 3.3V를 High로 인식) |
 | 초음파 센서 Echo | Echo → 1kΩ → GPIO 22, GPIO 22 → 2kΩ → GND (5V × 2/3 = 3.33V) |
-
-- 핀맵 : [pinmap.md](pinmap.md)
-- 회로도 : [circuit.drawio](circuit.drawio) (draw.io로 열어 수정)
-
-<!-- circuit.svg는 circuit.drawio와 같은 그림이다. draw.io에서 회로도를 고치면
-     파일 > 내보내기 > SVG로 circuit.svg를 다시 저장해야 아래 그림도 바뀐다. -->
 
 ![회로도](circuit.svg)
 
