@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1090" viewBox="0 0 1240 1090" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="40" y="40" width="320" height="740" fill="#d5e8d4" stroke="#4d7c3a"/>
+<text x="200" y="60" font-size="14" fill="#000000" text-anchor="middle">Raspberry Pi 5</text>
+<rect x="62" y="92" width="270" height="652" fill="#3a3a3a" stroke="#000000"/>
+<rect x="70" y="100" width="136" height="24" fill="#ffc9c9" stroke="#666666"/>
+<text x="138" y="115.9" font-size="11" fill="#000000" text-anchor="middle">3.3V  [1]</text>
+<rect x="214" y="100" width="110" height="24" fill="#fcc2d7" stroke="#666666"/>
+<text x="269" y="115.9" font-size="11" fill="#000000" text-anchor="middle">[2]  5V</text>
+<rect x="70" y="132" width="136" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="138" y="147.9" font-size="11" fill="#000000" text-anchor="middle">GPIO 2  [3]</text>
+<rect x="214" y="132" width="110" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="269" y="147.9" font-size="11" fill="#000000" text-anchor="middle">[4]  5V</text>
+<rect x="70" y="164" width="136" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="138" y="179.9" font-size="11" fill="#000000" text-anchor="middle">GPIO 3  [5]</text>
+<rect x="214" y="164" width="110" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="269" y="179.9" font-size="11" fill="#000000" text-anchor="middle">[6]  GND</text>
+<rect x="70" y="196" width="136" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="138" y="211.9" font-size="11" fill="#000000" text-anchor="middle">GPIO 4  [7]</text>
+<rect x="214" y="196" width="110" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="269" y="211.9" font-size="11" fill="#000000" text-anchor="middle">[8]  GPIO 14</text>
+<rect x="70" y="228" width="136" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="138" y="243.9" font-size="11" fill="#000000" text-anchor="middle">GND  [9]</text>
+<rect x="214" y="228" width="110" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="269" y="243.9" font-size="11" fill="#000000" text-anchor="middle">[10]  GPIO 15</text>
+<rect x="70" y="260" width="136" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="138" y="275.9" font-size="11" fill="#000000" text-anchor="middle">GPIO 17  [11]</text>
+<rect x="214" y="260" width="110" height="24" fill="#d0bfff" stroke="#666666"/>
+<text x="269" y="275.9" font-size="11" fill="#000000" text-anchor="middle">[12]  GPIO 18</text>
+<rect x="70" y="292" width="136" height="24" fill="#ffd8a8" stroke="#666666"/>
+<text x="138" y="307.9" font-size="11" fill="#000000" text-anchor="middle">GPIO 27  [13]</text>
+<rect x="214" y="292" width="110" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="269" y="307.9" font-size="11" fill="#000000" text-anchor="middle">[14]  GND</text>
+<rect x="70" y="324" width="136" height="24" fill="#dee2e6" stroke="#666666"/>
+<text x="138" y="339.9" font-size="11" fill="#000000" text-anchor="middle">GPIO 22  [15]</text>
+<rect x="214" y="324" width="110" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="269" y="339.9" font-size="11" fill="#000000" text-anchor="middle">[16]  GPIO 23</text>
+<rect x="70" y="356" width="136" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="138" y="371.9" font-size="11" fill="#000000" text-anchor="middle">3.3V  [17]</text>
+<rect x="214" y="356" width="110" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="269" y="371.9" font-size="11" fill="#000000" text-anchor="middle">[18]  GPIO 24</text>
+<rect x="70" y="388" width="136" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="138" y="403.9" font-size="11" fill="#000000" text-anchor="middle">GPIO 10  [19]</text>
+<rect x="214" y="388" width="110" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="269" y="403.9" font-size="11" fill="#000000" text-anchor="middle">[20]  GND</text>
+<rect x="70" y="420" width="136" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="138" y="435.9" font-size="11" fill="#000000" text-anchor="middle">GPIO 9  [21]</text>
+<rect x="214" y="420" width="110" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="269" y="435.9" font-size="11" fill="#000000" text-anchor="middle">[22]  GPIO 25</text>
+<rect x="70" y="452" width="136" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="138" y="467.9" font-size="11" fill="#000000" text-anchor="middle">GPIO 11  [23]</text>
+<rect x="214" y="452" width="110" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="269" y="467.9" font-size="11" fill="#000000" text-anchor="middle">[24]  GPIO 8</text>
+<rect x="70" y="484" width="136" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="138" y="499.9" font-size="11" fill="#000000" text-anchor="middle">GND  [25]</text>
+<rect x="214" y="484" width="110" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="269" y="499.9" font-size="11" fill="#000000" text-anchor="middle">[26]  GPIO 7</text>
+<rect x="70" y="516" width="136" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="138" y="531.9" font-size="11" fill="#000000" text-anchor="middle">GPIO 0  [27]</text>
+<rect x="214" y="516" width="110" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="269" y="531.9" font-size="11" fill="#000000" text-anchor="middle">[28]  GPIO 1</text>
+<rect x="70" y="548" width="136" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="138" y="563.9" font-size="11" fill="#000000" text-anchor="middle">GPIO 5  [29]</text>
+<rect x="214" y="548" width="110" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="269" y="563.9" font-size="11" fill="#000000" text-anchor="middle">[30]  GND</text>
+<rect x="70" y="580" width="136" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="138" y="595.9" font-size="11" fill="#000000" text-anchor="middle">GPIO 6  [31]</text>
+<rect x="214" y="580" width="110" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="269" y="595.9" font-size="11" fill="#000000" text-anchor="middle">[32]  GPIO 12</text>
+<rect x="70" y="612" width="136" height="24" fill="#f1f3f5" stroke="#666666"/>
+<text x="138" y="627.9" font-size="11" fill="#000000" text-anchor="middle">GPIO 13  [33]</text>
+<rect x="214" y="612" width="110" height="24" fill="#adb5bd" stroke="#666666"/>
+<text x="269" y="627.9" font-size="11" fill="#000000" text-anchor="middle">[34]  GND</text>
+<rect x="70" y="644" width="136" height="24" fill="#e6ccb2" stroke="#666666"/>
+<text x="138" y="659.9" font-size="11" fill="#000000" text-anchor="middle">GPIO 19  [35]</text>
+<rect x="214" y="644" width="110" height="24" fill="#ffec99" stroke="#666666"/>
+<text x="269" y="659.9" font-size="11" fill="#000000" text-anchor="middle">[36]  GPIO 16</text>
+<rect x="70" y="676" width="136" height="24" fill="#ffc078" stroke="#666666"/>
+<text x="138" y="691.9" font-size="11" fill="#000000" text-anchor="middle">GPIO 26  [37]</text>
+<rect x="214" y="676" width="110" height="24" fill="#ffa8a8" stroke="#666666"/>
+<text x="269" y="691.9" font-size="11" fill="#000000" text-anchor="middle">[38]  GPIO 20</text>
+<rect x="70" y="708" width="136" height="24" fill="#adb5bd" stroke="#666666"/>
+<text x="138" y="723.9" font-size="11" fill="#000000" text-anchor="middle">GND  [39]</text>
+<rect x="214" y="708" width="110" height="24" fill="#b2f2bb" stroke="#666666"/>
+<text x="269" y="723.9" font-size="11" fill="#000000" text-anchor="middle">[40]  GPIO 21</text>
+<rect x="590" y="140" width="610" height="910" fill="#f8f9fa" stroke="#868e96"/>
+<text x="895" y="1042" font-size="13" fill="#000000" text-anchor="middle">브레드보드</text>
+<rect x="610" y="170" width="14" height="860" fill="#ffa8a8" stroke="#e03131"/>
+<rect x="634" y="170" width="14" height="860" fill="#868e96" stroke="#212529"/>
+<rect x="1174" y="170" width="14" height="860" fill="#868e96" stroke="#212529"/>
+<text x="613" y="160.5" font-size="10" fill="#e03131" text-anchor="middle">3.3V</text>
+<text x="643" y="160.5" font-size="10" fill="#000000" text-anchor="middle">GND</text>
+<text x="1181" y="160.5" font-size="10" fill="#000000" text-anchor="middle">GND</text>
+<rect x="680" y="208" width="70" height="24" fill="#f5e6c8" stroke="#8a6d3b"/>
+<text x="715" y="223.9" font-size="11" fill="#000000" text-anchor="middle">330Ω</text>
+<ellipse cx="840" cy="220" rx="30" ry="30" fill="#343a40" stroke="#000000"/>
+<text x="840" y="223.9" font-size="11" fill="#ffffff" text-anchor="middle">부저</text>
+<rect x="960" y="300" width="140" height="170" fill="#a5d8ff" stroke="#1971c2"/>
+<text x="1030" y="462" font-size="11" fill="#000000" text-anchor="middle">HC-SR04</text>
+<ellipse cx="1033" cy="336" rx="28" ry="28" fill="#dee2e6" stroke="#495057"/>
+<text x="1033" y="339.9" font-size="11" fill="#000000" text-anchor="middle">T</text>
+<ellipse cx="1033" cy="408" rx="28" ry="28" fill="#dee2e6" stroke="#495057"/>
+<text x="1033" y="411.9" font-size="11" fill="#000000" text-anchor="middle">R</text>
+<rect x="900" y="308" width="60" height="24" fill="#e7f5ff" stroke="#1971c2"/>
+<text x="930" y="323.9" font-size="11" fill="#000000" text-anchor="middle">VCC</text>
+<rect x="900" y="348" width="60" height="24" fill="#e7f5ff" stroke="#1971c2"/>
+<text x="930" y="363.9" font-size="11" fill="#000000" text-anchor="middle">Trig</text>
+<rect x="900" y="388" width="60" height="24" fill="#e7f5ff" stroke="#1971c2"/>
+<text x="930" y="403.9" font-size="11" fill="#000000" text-anchor="middle">Echo</text>
+<rect x="900" y="428" width="60" height="24" fill="#e7f5ff" stroke="#1971c2"/>
+<text x="930" y="443.9" font-size="11" fill="#000000" text-anchor="middle">GND</text>
+<ellipse cx="740" cy="400" rx="6" ry="6" fill="#000000" stroke="#000000"/>
+<rect x="780" y="388" width="70" height="24" fill="#f5e6c8" stroke="#8a6d3b"/>
+<text x="815" y="403.9" font-size="11" fill="#000000" text-anchor="middle">1kΩ</text>
+<rect x="780" y="508" width="70" height="24" fill="#f5e6c8" stroke="#8a6d3b"/>
+<text x="815" y="523.9" font-size="11" fill="#000000" text-anchor="middle">1kΩ</text>
+<rect x="880" y="508" width="70" height="24" fill="#f5e6c8" stroke="#8a6d3b"/>
+<text x="915" y="523.9" font-size="11" fill="#000000" text-anchor="middle">1kΩ</text>
+<text x="760" y="494.5" font-size="10" fill="#000000" text-anchor="start">Echo 분압 (5V → 3.3V)</text>
+<rect x="680" y="598" width="70" height="24" fill="#f5e6c8" stroke="#8a6d3b"/>
+<text x="715" y="613.9" font-size="11" fill="#000000" text-anchor="middle">10kΩ</text>
+<ellipse cx="796" cy="610" rx="6" ry="6" fill="#000000" stroke="#000000"/>
+<rect x="840" y="588" width="60" height="44" fill="#ced4da" stroke="#495057"/>
+<text x="870" y="613.9" font-size="11" fill="#000000" text-anchor="middle">SW</text>
+<text x="910" y="596.9" font-size="11" fill="#000000" text-anchor="start">Check(Measure) 스위치</text>
+<rect x="840" y="552" width="60" height="24" fill="#ffd8a8" stroke="#d9480f"/>
+<text x="870" y="567.9" font-size="11" fill="#000000" text-anchor="middle">0.1µF</text>
+<rect x="680" y="768" width="70" height="24" fill="#f5e6c8" stroke="#8a6d3b"/>
+<text x="715" y="783.9" font-size="11" fill="#000000" text-anchor="middle">10kΩ</text>
+<ellipse cx="796" cy="780" rx="6" ry="6" fill="#000000" stroke="#000000"/>
+<rect x="840" y="758" width="60" height="44" fill="#ced4da" stroke="#495057"/>
+<text x="870" y="783.9" font-size="11" fill="#000000" text-anchor="middle">SW</text>
+<text x="910" y="766.9" font-size="11" fill="#000000" text-anchor="start">Start 스위치</text>
+<rect x="840" y="722" width="60" height="24" fill="#ffd8a8" stroke="#d9480f"/>
+<text x="870" y="737.9" font-size="11" fill="#000000" text-anchor="middle">0.1µF</text>
+<rect x="680" y="848" width="70" height="24" fill="#f5e6c8" stroke="#8a6d3b"/>
+<text x="715" y="863.9" font-size="11" fill="#000000" text-anchor="middle">330Ω</text>
+<ellipse cx="820" cy="860" rx="20" ry="20" fill="#ffe066" stroke="#e0a800"/>
+<text x="850" y="846.9" font-size="11" fill="#000000" text-anchor="start">LED 노랑</text>
+<rect x="680" y="908" width="70" height="24" fill="#f5e6c8" stroke="#8a6d3b"/>
+<text x="715" y="923.9" font-size="11" fill="#000000" text-anchor="middle">330Ω</text>
+<ellipse cx="820" cy="920" rx="20" ry="20" fill="#ff8787" stroke="#fa5252"/>
+<text x="850" y="906.9" font-size="11" fill="#000000" text-anchor="start">LED 빨강</text>
+<rect x="680" y="968" width="70" height="24" fill="#f5e6c8" stroke="#8a6d3b"/>
+<text x="715" y="983.9" font-size="11" fill="#000000" text-anchor="middle">330Ω</text>
+<ellipse cx="820" cy="980" rx="20" ry="20" fill="#69db7c" stroke="#2f9e44"/>
+<text x="850" y="966.9" font-size="11" fill="#000000" text-anchor="start">LED 초록</text>
+<rect x="40" y="830" width="430" height="160" fill="#fff9db" stroke="#f08c00"/>
+<text x="48" y="847" font-size="11" fill="#000000" text-anchor="start">안내</text>
+<text x="48" y="863.5" font-size="11" fill="#000000" text-anchor="start">· [ ] 안의 숫자는 40핀 헤더의 물리 핀 번호</text>
+<text x="48" y="880" font-size="11" fill="#000000" text-anchor="start">· 색이 칠해진 핀이 이 프로젝트에서 쓰는 핀</text>
+<text x="48" y="896.5" font-size="11" fill="#000000" text-anchor="start">· 선 색은 구분용이며 실제 점퍼선 색과 다를 수 있음</text>
+<text x="48" y="913" font-size="11" fill="#000000" text-anchor="start">· 부품 위치는 보기 좋게 정리한 것으로 실제 꽂은 위치와 다름</text>
+<text x="48" y="929.5" font-size="11" fill="#000000" text-anchor="start">· 스위치 : 10kΩ 풀업 + 0.1µF 병렬 (누르면 GPIO = 0)</text>
+<text x="48" y="946" font-size="11" fill="#000000" text-anchor="start">· Echo 분압 : 1kΩ / 2kΩ(1kΩ 2개 직렬) → 5V x 2/3 = 3.33V</text>
+<text x="48" y="962.5" font-size="11" fill="#000000" text-anchor="start">· 센서 Vcc는 3.3V와 섞이지 않게 2번 핀(5V)에 직접 연결</text>
+<polyline points="196,124 196,128 617,128 617,170" fill="none" stroke="#e03131" stroke-width="2"/>
+<polyline points="324, 112, 930,112 930,308" fill="none" stroke="#c2255c" stroke-width="2"/>
+<polyline points="324, 624, 634,624" fill="none" stroke="#212529" stroke-width="2"/>
+<polyline points="196,732 196,736 634,736" fill="none" stroke="#212529" stroke-width="2"/>
+<polyline points="648,1015 1174,1015" fill="none" stroke="#212529" stroke-width="2"/>
+<polyline points="324, 272, 400,272 400,220 680,220" fill="none" stroke="#7048e8" stroke-width="2"/>
+<polyline points="750,220 810,220" fill="none" stroke="#7048e8" stroke-width="2"/>
+<polyline points="870,220 1174,220" fill="none" stroke="#212529" stroke-width="2"/>
+<polyline points="930,452 930,485 1174,485" fill="none" stroke="#212529" stroke-width="2"/>
+<polyline points="196,316 196,320 420,320 420,360 900,360" fill="none" stroke="#f08c00" stroke-width="2"/>
+<polyline points="196,348 196,352 440,352 440,400 734,400" fill="none" stroke="#868e96" stroke-width="2"/>
+<polyline points="746,400 780,400" fill="none" stroke="#868e96" stroke-width="2"/>
+<polyline points="850,400 900,400" fill="none" stroke="#868e96" stroke-width="2"/>
+<polyline points="740,406 740,520 780,520" fill="none" stroke="#868e96" stroke-width="2"/>
+<polyline points="850,520 880,520" fill="none" stroke="#868e96" stroke-width="2"/>
+<polyline points="950,520 1174,520" fill="none" stroke="#212529" stroke-width="2"/>
+<polyline points="796,604 796,564 840,564" fill="none" stroke="#8d5524" stroke-width="2"/>
+<polyline points="900,564 1174,564" fill="none" stroke="#212529" stroke-width="2"/>
+<polyline points="624,610 680,610" fill="none" stroke="#e03131" stroke-width="2"/>
+<polyline points="750,610 790,610" fill="none" stroke="#8d5524" stroke-width="2"/>
+<polyline points="802,610 840,610" fill="none" stroke="#8d5524" stroke-width="2"/>
+<polyline points="900,610 1174,610" fill="none" stroke="#212529" stroke-width="2"/>
+<polyline points="196,668 196,672 460,672 460,640 796,640 796,616" fill="none" stroke="#8d5524" stroke-width="2"/>
+<polyline points="796,774 796,734 840,734" fill="none" stroke="#e8590c" stroke-width="2"/>
+<polyline points="900,734 1174,734" fill="none" stroke="#212529" stroke-width="2"/>
+<polyline points="624,780 680,780" fill="none" stroke="#e03131" stroke-width="2"/>
+<polyline points="750,780 790,780" fill="none" stroke="#e8590c" stroke-width="2"/>
+<polyline points="802,780 840,780" fill="none" stroke="#e8590c" stroke-width="2"/>
+<polyline points="900,780 1174,780" fill="none" stroke="#212529" stroke-width="2"/>
+<polyline points="196,700 196,704 480,704 480,810 796,810 796,786" fill="none" stroke="#e8590c" stroke-width="2"/>
+<polyline points="324, 656, 500,656 500,860 680,860" fill="none" stroke="#e0a800" stroke-width="2"/>
+<polyline points="750,860 800,860" fill="none" stroke="#e0a800" stroke-width="2"/>
+<polyline points="840,860 1174,860" fill="none" stroke="#212529" stroke-width="2"/>
+<polyline points="324, 688, 520,688 520,920 680,920" fill="none" stroke="#fa5252" stroke-width="2"/>
+<polyline points="750,920 800,920" fill="none" stroke="#fa5252" stroke-width="2"/>
+<polyline points="840,920 1174,920" fill="none" stroke="#212529" stroke-width="2"/>
+<polyline points="324, 720, 540,720 540,980 680,980" fill="none" stroke="#2f9e44" stroke-width="2"/>
+<polyline points="750,980 800,980" fill="none" stroke="#2f9e44" stroke-width="2"/>
+<polyline points="840,980 1174,980" fill="none" stroke="#212529" stroke-width="2"/>
+</svg>
