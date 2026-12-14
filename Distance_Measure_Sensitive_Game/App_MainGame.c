@@ -269,9 +269,9 @@ int main(int argc, char *argv[])
 								}
 							}
 						}
-						usleep(10000);
-						wait_led_pid = waitpid(led_timer_pid, &led_status, WNOHANG);
 					}
+					usleep(10000);
+					wait_led_pid = waitpid(led_timer_pid, &led_status, WNOHANG);
 				}
 				if (success)
 				{
