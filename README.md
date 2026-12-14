@@ -1,4 +1,4 @@
-# Project-DistanceMeasureSensitiveGame
+# DistanceMeasureSensitiveGame
 > 부저로 들려준 음을 듣고, 초음파 센서 앞의 거리로 그 음을 맞히는 게임
 
 | 기간 |
